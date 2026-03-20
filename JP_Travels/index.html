@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travo - Travel Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-icon">✈</span>
+        <span>Travo</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#packages">Packages</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#offers">Offers</a>
+        <a href="#testimonials">Reviews</a>
+        
+      </nav>
+
+      <div class="nav-actions">
+        <button class="sign-btn"><a href="sign.html">Sign In</a></button>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-banner">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="hero-tag">Premium Flight Packages</p>
+          <h1>Discover your travel journey</h1>
+          <p class="hero-subtitle">
+            Search deals on hotels, flights, and handpicked holiday packages for your next unforgettable trip.
+          </p>
+        </div>
+      </div>
+
+
+  <!-- Popular Destinations -->
+  <section class="section" id="destinations">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-tag">Top Picks</p>
+        <h2>Popular Destinations</h2>
+        <p>Explore trending places loved by travelers around the world.</p>
+      </div>
+
+      <div class="destination-grid">
+        <div class="destination-card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Paris">
+          <div class="destination-info">
+            <h3>Paris</h3>
+            <p>Romantic streets, iconic landmarks, and unforgettable city vibes.</p>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Bali">
+          <div class="destination-info">
+            <h3>Bali</h3>
+            <p>Tropical beauty, beachside luxury, and rich cultural charm.</p>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai">
+          <div class="destination-info">
+            <h3>Dubai</h3>
+            <p>Modern skyline, desert adventures, and luxury shopping experiences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="section packages-section" id="packages">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-tag">Best Packages</p>
+        <h2>Featured Travel Packages</h2>
+        <p>Premium flight-inclusive trips with carefully curated stays and experiences.</p>
+        
+      </div>
+
+      <div class="packages-grid">
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80" alt="Paris Package">
+          <div class="package-content">
+            <h3>Paris, France</h3>
+            <p>5 nights in Paris with hotel stay, breakfast, and round-trip flight included.</p>
+            <div class="package-meta">
+              <span>✈ Flight Included</span>
+              <span class="price">₹84,999</span>
+            </div>
+           <button><a href="booking.html" class="btn">Book Now</a></button> 
+            
+            
+
+          </div>
+        </div>
+
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Bali Package">
+          <div class="package-content">
+            <h3>Bali, Indonesia</h3>
+            <p>4 nights in a premium beach resort with airport transfer and return flights.</p>
+            <div class="package-meta">
+              <span>✈ Flight Included</span>
+              <span class="price">₹69,999</span>
+            </div>
+            <button><a href="booking.html" class="btn">Book Now</a></button> 
+            
+ 
+          </div>
+        </div>
+
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=800&q=80" alt="Dubai Package">
+          <div class="package-content">
+            <h3>Dubai, UAE</h3>
+            <p>Luxury 4-night trip with city tour, Burj Khalifa visit, and flight tickets.</p>
+            <div class="package-meta">
+              <span>✈ Flight Included</span>
+              <span class="price">₹59,999</span>
+            </div>
+            
+           <button><a href="booking.html" class="btn">Book Now</a></button> 
+          </div>
+        </div>
+
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=800&q=80" alt="Maldives Package">
+          <div class="package-content">
+            <h3>Maldives</h3>
+            <p>3 nights in an overwater villa with meals, speedboat transfer, and flights.</p>
+            <div class="package-meta">
+              <span>✈ Flight Included</span>
+              <span class="price">₹99,999</span>
+            </div>
+            
+           <button><a href="booking.html" class="btn">Book Now</a></button> 
+            
+  
+          </div>
+        </div>
+
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Switzerland Package">
+          <div class="package-content">
+            <h3>Switzerland</h3>
+            <p>6 nights scenic European holiday with mountain rail pass and return airfare.</p>
+            <div class="package-meta">
+              <span>✈ Flight Included</span>
+              <span class="price">₹1,24,999</span>
+            </div>
+            
+           <button><a href="booking.html" class="btn">Book Now</a></button> 
+            
+
+          </div>
+        </div>
+
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=800&q=80" alt="Singapore Package">
+          <div class="package-content">
+            <h3>Singapore</h3>
+            <p>4 nights city break with hotel stay, Sentosa visit, and round-trip flights.</p>
+            <div class="package-meta">
+              <span>✈ Flight Included</span>
+              <span class="price">₹54,999</span>
+            </div>
+            
+           <button><a href="booking.html" class="btn">Book Now</a></button> 
+          
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section why-us">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-tag">Why Us</p>
+        <h2>Why choose Travo</h2>
+        <p>We make booking simple, smooth, and stress-free for every traveler.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">✈</div>
+          <h3>Flight Included</h3>
+          <p>Most packages include round-trip flights for a hassle-free booking experience.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💎</div>
+          <h3>Premium Stays</h3>
+          <p>Carefully selected hotels and resorts with comfort, quality, and great locations.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Instant Booking</h3>
+          <p>Simple booking flow with quick confirmation and clear package details.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🛟</div>
+          <h3>24/7 Support</h3>
+          <p>Dedicated support team available anytime for travel assistance and help.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers -->
+  <section class="section offers-section" id="offers">
+    <div class="container">
+      <div class="offer-banner">
+        <div>
+          <p class="section-tag">Special Offer</p>
+          <h2>Save up to 35% on summer flight packages</h2>
+          <p>Limited-time deals on selected international trips with hotel and airfare included.</p>
+        </div>
+        <a href="#packages" class="offer-btn">Explore Deals</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-tag">Testimonials</p>
+        <h2>What travelers say</h2>
+        <p>Real reviews from happy customers who booked their journeys with us.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>"The booking process was super easy and the Bali package was exactly as promised. Loved the smooth experience."</p>
+          <h4>Priya S.</h4>
+          <span>Booked Bali Package</span>
+        </div>
+
+        <div class="testimonial-card">
+          <p>"Very clean website, premium feel, and the Paris trip package had amazing value with flights included."</p>
+          <h4>Arun K.</h4>
+          <span>Booked Paris Package</span>
+        </div>
+
+        <div class="testimonial-card">
+          <p>"I liked how simple everything was. Great deals, nice hotels, and fast support from the team."</p>
+          <h4>Meena R.</h4>
+          <span>Booked Dubai Package</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo footer-logo">
+          <span class="logo-icon">✈</span>
+          <span>Travo</span>
+        </a>
+        <p>Your trusted partner for premium travel and flight-inclusive holiday packages.</p>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p>Email: support@travo.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#packages">Packages</a></p>
+        <p><a href="#offers">Offers</a></p>
+        <p><a href="#testimonials">Testimonials</a></p>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Travo. All rights reserved.</p>
+    </div>
+  </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

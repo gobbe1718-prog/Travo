@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travo - Travel Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-icon">✈</span>
+        <span>Travo</span>
+      </a>
+      <div class="nav-actions">
+        <button class="sign-btn">Sign In</button>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <html class="hero">
+    <body class="container">
+      <div class="hero-banner">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="hero-tag">Premium Flight Packages</p>
+          <h1>Discover your travel journey</h1>
+          <p class="hero-subtitle">
+            Search deals on hotels, flights, and handpicked holiday packages for your next unforgettable trip.
+          </p>
+        </div>
+      </div>
+
+
+<form id="bookingForm" class="booking-form">
+  <div class="form-group">
+    <label for="username">Your Name</label>
+    <input type="text" id="username" placeholder="Enter your full name" />
+  </div>
+
+   <div class="form-group">
+    <label for="destination">Where from?</label>
+    <input type="text" id="destination" placeholder="Your locations" />
+  </div>
+
+  <div class="form-group">
+    <label for="destination">Where to?</label>
+    <input type="text" id="destination" placeholder="Search destinations" />
+  </div>
+
+  <div class="form-group">
+    <label for="checkin">Arrival Date</label>
+    <input type="date" id="checkin" />
+  </div>
+
+  <div class="form-group">
+    <label for="checkout">Depature Date</label>
+    <input type="date" id="checkout" />
+  </div>
+
+  <div class="form-group">
+    <label for="travelers">Travelers</label>
+    <select id="travelers">
+      <option value="">Select</option>
+      <option>1 Traveler</option>
+      <option>2 Travelers</option>
+      <option>3 Travelers</option>
+      <option>4 Travelers</option>
+      <option>5+ Travelers</option>
+    </select>
+  </div>
+
+  <button type="submit" class="book-btn">Book Now</button>
+</form>
+
+<p class="form-message" id="formMessage"></p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+ <script src="script.js"></script>
+</body>
+</html>
